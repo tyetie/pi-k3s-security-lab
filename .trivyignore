@@ -1,0 +1,2 @@
+# Intentional negative test manifest used to verify Kyverno admission blocking
+manifests/bad-pod.yaml
