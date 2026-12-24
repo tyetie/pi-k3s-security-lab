@@ -1,0 +1,6 @@
+.kube/
+*.key
+*.pem
+*.crt
+.env
+__pycache__/

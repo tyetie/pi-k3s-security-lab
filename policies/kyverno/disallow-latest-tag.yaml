@@ -1,0 +1,22 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: disallow-latest-tag
+spec:
+  validationFailureAction: Enforce
+  background: true
+  rules:
+    - name: require-image-tag
+      match:
+        any:
+          - resources:
+              kinds:
+                - Pod
+              namespaces:
+                - lab-workloads
+      validate:
+        message: "Using ':latest' or untagged images is forbidden in lab-workloads."
+        pattern:
+          spec:
+            containers:
+              - image: "!*:latest && *:*/*"
