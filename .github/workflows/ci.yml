@@ -18,4 +18,5 @@ jobs:
           scanners: config,secret
           severity: HIGH,CRITICAL
           exit-code: "1"
+          skip-files: manifests/bad-pod.yaml
           scan-ref: .

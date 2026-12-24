@@ -1,4 +1,0 @@
-# Intentional negative test (manifests/bad-pod.yaml) for Kyverno admission enforcement
-KSV-0017
-KSV-0118
-KSV-0014
